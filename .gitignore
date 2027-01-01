@@ -1,0 +1,23 @@
+.venv/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+dist/
+build/
+runs/
+figures/
+*.npz
+!src/citbench/reference.npz
+!src/citbench/ranks.npz
+*.pt
+*.safetensors
+*.jsonl
+.env
+manual/node_modules/
+_site/
+
+# Local previews and verification notes
+previews/
+verification/
+.DS_Store

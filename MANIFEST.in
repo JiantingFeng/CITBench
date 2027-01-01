@@ -1,0 +1,11 @@
+include README.md PYPI.md
+include DATA.md
+recursive-include notebooks *.ipynb
+recursive-include tools *.py
+include uv.lock .python-version
+graft docs
+graft manual
+prune manual/node_modules
+global-exclude .DS_Store *.pyc
+recursive-include guide *.md
+include references.bib CITATION.cff

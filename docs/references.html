@@ -1,0 +1,516 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="./">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="search" title="Search" href="search.html"><link rel="next" title="MIT License" href="license.html"><link rel="prev" title="How to cite" href="citation.html">
+
+    <link rel="shortcut icon" href="_static/mark.svg"><!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
+        <title>References - CITBench</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="_static/katex/katex.min.css?v=faa0104d" />
+    <link rel="stylesheet" type="text/css" href="_static/manual.css?v=eff83d78" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-brand-primary: #222222;
+  --color-brand-content: #222222;
+  --color-background-secondary: #f6f6f5;
+  --color-foreground-primary: #171717;
+  --color-foreground-secondary: #505050;
+  --color-link: #222222;
+  --color-background-border: #e4e1db;
+  --color-link--hover: #694d00;
+  --font-stack: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #ffdc60;
+  --color-brand-content: #ffdc60;
+  --color-background-primary: #181818;
+  --color-background-secondary: #111111;
+  --color-link: #ffdc60;
+  --color-link--hover: #ffefb3;
+  --font-stack: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #ffdc60;
+  --color-brand-content: #ffdc60;
+  --color-background-primary: #181818;
+  --color-background-secondary: #111111;
+  --color-link: #ffdc60;
+  --color-link--hover: #ffefb3;
+  --font-stack: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="index.html"><div class="brand">CITBench</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon no-toc" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="index.html">
+  
+  <span class="sidebar-brand-text">CITBench</span>
+  
+</a><form class="sidebar-search-container" method="get" action="search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <p class="caption" role="heading"><span class="caption-text">Get started</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="quickstart.html">Quick start</a></li>
+<li class="toctree-l1"><a class="reference internal" href="example-first_test.html">First tutorial</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Dataset construction</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="real-examples.html">Real examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="laws.html">Sampling laws</a></li>
+<li class="toctree-l1"><a class="reference internal" href="example-06_dataset.html">Build a dataset</a></li>
+<li class="toctree-l1"><a class="reference internal" href="data.html">Data and models</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Existing tests</span></p>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="catalog.html">Method catalog</a><input aria-label="Toggle navigation of Method catalog" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="observed.html">Observed data only</a></li>
+<li class="toctree-l2"><a class="reference internal" href="response.html">Known response law</a></li>
+<li class="toctree-l2"><a class="reference internal" href="assisted.html">Additional inputs</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="continuous.html">Continuous scores</a></li>
+<li class="toctree-l1"><a class="reference internal" href="calibration.html">Calibration</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Custom tests</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="methods.html">Connect a test</a></li>
+<li class="toctree-l1"><a class="reference internal" href="example-07_test.html">Build a test</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Evaluate</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="interpret.html">Read the results</a></li>
+<li class="toctree-l1"><a class="reference internal" href="gallery.html">Plot gallery</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reproduce.html">Reproducibility</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="examples.html">Notebooks</a><input aria-label="Toggle navigation of Notebooks" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="example-00_reproduce.html">Reproducibility check</a></li>
+<li class="toctree-l2"><a class="reference internal" href="example-01_compare.html">Custom tests</a></li>
+<li class="toctree-l2"><a class="reference internal" href="example-02_continuous.html">Continuous panels</a></li>
+<li class="toctree-l2"><a class="reference internal" href="example-03_thesis.html">Archive replay</a></li>
+<li class="toctree-l2"><a class="reference internal" href="example-04_plots.html">Diagnostic plots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="example-05_calibration.html">Calibration</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="api.html">Python API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cli.html">Command line</a></li>
+<li class="toctree-l1"><a class="reference internal" href="citation.html">How to cite</a></li>
+<li class="toctree-l1 current current-page"><a class="current reference internal" href="#">References</a></li>
+<li class="toctree-l1"><a class="reference internal" href="license.html">MIT License</a></li>
+</ul>
+
+</div>
+</div>
+
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon no-toc" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section class="tex2jax_ignore mathjax_ignore" id="references">
+<h1>References<a class="headerlink" href="#references" title="Link to this heading">¶</a></h1>
+<p><a class="reference internal" href="citation.html"><span class="std std-doc">How to cite CITBench</span></a> · <a href="references.bib" download>Download all references (.bib)</a></p>
+<p>See the <a class="reference internal" href="catalog.html"><span class="std std-doc">method catalog</span></a> for differences between the original methods and the benchmark configurations.</p>
+<div class="docutils container" id="id1">
+<div role="list" class="citation-list">
+<div class="citation bib-entry" id="ref-aug" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></span>
+<p>Banerjee, B. (2026). <a class="bib-title reference external" href="https://arxiv.org/abs/2509.10817v2">Conditional Independence Testing Using Exchangeable Pairs</a>. <em>arXiv:2509.10817v2, preprint</em>.<a class="bib-download" href="bib/aug.bib" download data-bibtex="@misc{aug,&#10;    author = &quot;Banerjee, Bilol&quot;,&#10;    title = &quot;Conditional Independence Testing Using Exchangeable Pairs&quot;,&#10;    year = &quot;2026&quot;,&#10;    howpublished = &quot;arXiv:2509.10817v2, preprint&quot;,&#10;    url = &quot;https://arxiv.org/abs/2509.10817v2&quot;&#10;}&#10;" aria-label="Download BibTeX for Conditional Independence Testing Using Exchangeable Pairs">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-gkcm" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></span>
+<p>Bergen, L., Sejdinovic, D., &amp; Didelez, V. (2026). <a class="bib-title reference external" href="https://proceedings.mlr.press/v323/bergen26a.html">The Generalised Kernel Covariance Measure</a>. <em>Proceedings of the Fifth Conference on Causal Learning and Reasoning</em>, Proceedings of Machine Learning Research, <em>323</em>, 1198–1220.<a class="bib-download" href="bib/gkcm.bib" download data-bibtex="@inproceedings{gkcm,&#10;    author = &quot;Bergen, Luca and Sejdinovic, Dino and Didelez, Vanessa&quot;,&#10;    title = &quot;The Generalised Kernel Covariance Measure&quot;,&#10;    booktitle = &quot;Proceedings of the Fifth Conference on Causal Learning and Reasoning&quot;,&#10;    series = &quot;Proceedings of Machine Learning Research&quot;,&#10;    volume = &quot;323&quot;,&#10;    pages = &quot;1198--1220&quot;,&#10;    year = &quot;2026&quot;,&#10;    publisher = &quot;PMLR&quot;,&#10;    url = &quot;https://proceedings.mlr.press/v323/bergen26a.html&quot;&#10;}&#10;" aria-label="Download BibTeX for The Generalised Kernel Covariance Measure">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-cpt" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></span>
+<p>Berrett, T. B., Wang, Y., Barber, R. F., &amp; Samworth, R. J. (2020). <a class="bib-title reference external" href="https://doi.org/10.1111/rssb.12340">The Conditional Permutation Test for Independence While Controlling for Confounders</a>. <em>Journal of the Royal Statistical Society Series B: Statistical Methodology</em>, <em>82</em>(1), 175–197.<a class="bib-download" href="bib/cpt.bib" download data-bibtex="@article{cpt,&#10;    author = &quot;Berrett, Thomas B. and Wang, Yi and Barber, Rina Foygel and Samworth, Richard J.&quot;,&#10;    title = &quot;The Conditional Permutation Test for Independence While Controlling for Confounders&quot;,&#10;    journal = &quot;Journal of the Royal Statistical Society Series B: Statistical Methodology&quot;,&#10;    volume = &quot;82&quot;,&#10;    number = &quot;1&quot;,&#10;    pages = &quot;175--197&quot;,&#10;    year = &quot;2020&quot;,&#10;    doi = &quot;10.1111/rssb.12340&quot;&#10;}&#10;" aria-label="Download BibTeX for The Conditional Permutation Test for Independence While Controlling for Confounders">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-crt" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>4<span class="fn-bracket">]</span></span>
+<p>Candès, E., Fan, Y., Janson, L., &amp; Lv, J. (2018). <a class="bib-title reference external" href="https://doi.org/10.1111/rssb.12265">Panning for gold: ‘model-X’ knockoffs for high dimensional controlled variable selection</a>. <em>Journal of the Royal Statistical Society Series B: Statistical Methodology</em>, <em>80</em>(3), 551–577.<a class="bib-download" href="bib/crt.bib" download data-bibtex="@article{crt,&#10;    author = &quot;Candès, Emmanuel and Fan, Yingying and Janson, Lucas and Lv, Jinchi&quot;,&#10;    title = &quot;Panning for gold: {‘model-X’} knockoffs for high dimensional controlled variable selection&quot;,&#10;    year = &quot;2018&quot;,&#10;    url = &quot;https://arxiv.org/abs/1610.02351&quot;,&#10;    journal = &quot;Journal of the Royal Statistical Society Series B: Statistical Methodology&quot;,&#10;    doi = &quot;10.1111/rssb.12265&quot;,&#10;    volume = &quot;80&quot;,&#10;    number = &quot;3&quot;,&#10;    pages = &quot;551--577&quot;&#10;}&#10;" aria-label="Download BibTeX for Panning for gold: ‘model-X’ knockoffs for high dimensional controlled variable selection">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-coco" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>5<span class="fn-bracket">]</span></span>
+<p>Chen, X., Fang, H., Lin, T.-Y., Vedantam, R., Gupta, S., Dollár, P., &amp; Zitnick, C. L. (2015). <a class="bib-title reference external" href="https://arxiv.org/abs/1504.00325">Microsoft COCO Captions: Data Collection and Evaluation Server</a>. <em>arXiv:1504.00325</em>.<a class="bib-download" href="bib/coco.bib" download data-bibtex="@misc{coco,&#10;    author = &quot;Chen, Xinlei and Fang, Hao and Lin, Tsung-Yi and Vedantam, Ramakrishna and Gupta, Saurabh and Dollár, Piotr and Zitnick, C. Lawrence&quot;,&#10;    title = &quot;{Microsoft COCO Captions}: Data Collection and Evaluation Server&quot;,&#10;    year = &quot;2015&quot;,&#10;    howpublished = &quot;arXiv:1504.00325&quot;,&#10;    url = &quot;https://arxiv.org/abs/1504.00325&quot;&#10;}&#10;" aria-label="Download BibTeX for Microsoft COCO Captions: Data Collection and Evaluation Server">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-hsic" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>6<span class="fn-bracket">]</span></span>
+<p>Gretton, A., Fukumizu, K., Teo, C. H., Song, L., Schölkopf, B., &amp; Smola, A. J. (2007). <a class="bib-title reference external" href="https://proceedings.neurips.cc/paper_files/paper/2007/hash/d5cfead94f5350c12c322b5b664544c1-Abstract.html">A Kernel Statistical Test of Independence</a>. <em>Advances in Neural Information Processing Systems</em>, <em>20</em>, 585–592.<a class="bib-download" href="bib/hsic.bib" download data-bibtex="@inproceedings{hsic,&#10;    author = &quot;Gretton, Arthur and Fukumizu, Kenji and Teo, Choon H. and Song, Le and Schölkopf, Bernhard and Smola, Alex J.&quot;,&#10;    title = &quot;A Kernel Statistical Test of Independence&quot;,&#10;    booktitle = &quot;Advances in Neural Information Processing Systems&quot;,&#10;    volume = &quot;20&quot;,&#10;    pages = &quot;585--592&quot;,&#10;    publisher = &quot;Curran Associates, Inc.&quot;,&#10;    year = &quot;2007&quot;,&#10;    url = &quot;https://proceedings.neurips.cc/paper\_files/paper/2007/hash/d5cfead94f5350c12c322b5b664544c1-Abstract.html&quot;&#10;}&#10;" aria-label="Download BibTeX for A Kernel Statistical Test of Independence">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-normalized" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>7<span class="fn-bracket">]</span></span>
+<p>Grünwald, P., Henzi, A., &amp; Lardy, T. (2024). <a class="bib-title reference external" href="https://doi.org/10.1080/01621459.2023.2205607">Anytime-Valid Tests of Conditional Independence Under Model-X</a>. <em>Journal of the American Statistical Association</em>, <em>119</em>(546), 1554–1565.<a class="bib-download" href="bib/normalized.bib" download data-bibtex="@article{normalized,&#10;    author = &quot;Grünwald, Peter and Henzi, Alexander and Lardy, Tyron&quot;,&#10;    title = &quot;Anytime-Valid Tests of Conditional Independence Under {Model-X}&quot;,&#10;    journal = &quot;Journal of the American Statistical Association&quot;,&#10;    volume = &quot;119&quot;,&#10;    number = &quot;546&quot;,&#10;    year = &quot;2024&quot;,&#10;    pages = &quot;1554--1565&quot;,&#10;    doi = &quot;10.1080/01621459.2023.2205607&quot;&#10;}&#10;" aria-label="Download BibTeX for Anytime-Valid Tests of Conditional Independence Under Model-X">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-hhg" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>8<span class="fn-bracket">]</span></span>
+<p>Heller, R., Heller, Y., &amp; Gorfine, M. (2013). <a class="bib-title reference external" href="https://doi.org/10.1093/biomet/ass070">A Consistent Multivariate Test of Association Based on Ranks of Distances</a>. <em>Biometrika</em>, <em>100</em>(2), 503–510.<a class="bib-download" href="bib/hhg.bib" download data-bibtex="@article{hhg,&#10;    author = &quot;Heller, Ruth and Heller, Yair and Gorfine, Malka&quot;,&#10;    title = &quot;A Consistent Multivariate Test of Association Based on Ranks of Distances&quot;,&#10;    journal = &quot;Biometrika&quot;,&#10;    volume = &quot;100&quot;,&#10;    number = &quot;2&quot;,&#10;    pages = &quot;503--510&quot;,&#10;    year = &quot;2013&quot;,&#10;    doi = &quot;10.1093/biomet/ass070&quot;&#10;}&#10;" aria-label="Download BibTeX for A Consistent Multivariate Test of Association Based on Ranks of Distances">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-kpc" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>9<span class="fn-bracket">]</span></span>
+<p>Huang, Z., Deb, N., &amp; Sen, B. (2022). <a class="bib-title reference external" href="https://www.jmlr.org/papers/v23/21-493.html">Kernel Partial Correlation Coefficient — a Measure of Conditional Dependence</a>. <em>Journal of Machine Learning Research</em>, <em>23</em>(216), 1–58.<a class="bib-download" href="bib/kpc.bib" download data-bibtex="@article{kpc,&#10;    author = &quot;Huang, Zhen and Deb, Nabarun and Sen, Bodhisattva&quot;,&#10;    title = &quot;Kernel Partial Correlation Coefficient --- a Measure of Conditional Dependence&quot;,&#10;    journal = &quot;Journal of Machine Learning Research&quot;,&#10;    year = &quot;2022&quot;,&#10;    volume = &quot;23&quot;,&#10;    number = &quot;216&quot;,&#10;    pages = &quot;1--58&quot;,&#10;    url = &quot;https://www.jmlr.org/papers/v23/21-493.html&quot;&#10;}&#10;" aria-label="Download BibTeX for Kernel Partial Correlation Coefficient — a Measure of Conditional Dependence">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-localperm" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>10<span class="fn-bracket">]</span></span>
+<p>Huegle, J., Hagedorn, C., &amp; Schlosser, R. (2023). <a class="bib-title reference external" href="https://doi.org/10.1007/978-3-031-43412-9_32">A KNN-Based Non-Parametric Conditional Independence Test for Mixed Data and Application in Causal Discovery</a>. <em>Machine Learning and Knowledge Discovery in Databases: Research Track</em>, Lecture Notes in Computer Science, <em>14169</em>, 541–558.<a class="bib-download" href="bib/localperm.bib" download data-bibtex="@inproceedings{localperm,&#10;    author = &quot;Huegle, Johannes and Hagedorn, Christopher and Schlosser, Rainer&quot;,&#10;    title = &quot;A {KNN}-Based Non-Parametric Conditional Independence Test for Mixed Data and Application in Causal Discovery&quot;,&#10;    booktitle = &quot;Machine Learning and Knowledge Discovery in Databases: Research Track&quot;,&#10;    series = &quot;Lecture Notes in Computer Science&quot;,&#10;    volume = &quot;14169&quot;,&#10;    year = &quot;2023&quot;,&#10;    pages = &quot;541--558&quot;,&#10;    publisher = &quot;Springer&quot;,&#10;    doi = &quot;10.1007/978-3-031-43412-9\_32&quot;&#10;}&#10;" aria-label="Download BibTeX for A KNN-Based Non-Parametric Conditional Independence Test for Mixed Data and Application in Causal Discovery">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-pcr" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>11<span class="fn-bracket">]</span></span>
+<p>Javanmard, A. &amp; Mehrabi, M. (2025). <a class="bib-title reference external" href="https://doi.org/10.1109/TIT.2025.3618595">Pearson Chi-Squared Conditional Randomization Test</a>. <em>IEEE Transactions on Information Theory</em>, <em>71</em>(12), 9617–9646.<a class="bib-download" href="bib/pcr.bib" download data-bibtex="@article{pcr,&#10;    author = &quot;Javanmard, Adel and Mehrabi, Mohammad&quot;,&#10;    title = &quot;{Pearson} Chi-Squared Conditional Randomization Test&quot;,&#10;    journal = &quot;IEEE Transactions on Information Theory&quot;,&#10;    volume = &quot;71&quot;,&#10;    number = &quot;12&quot;,&#10;    year = &quot;2025&quot;,&#10;    pages = &quot;9617--9646&quot;,&#10;    doi = &quot;10.1109/TIT.2025.3618595&quot;&#10;}&#10;" aria-label="Download BibTeX for Pearson Chi-Squared Conditional Randomization Test">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-rpgcm" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>12<span class="fn-bracket">]</span></span>
+<p>Jin, D., Chen, Z., Li, T., &amp; Teng, J. (2026). <a class="bib-title reference external" href="https://neurips.cc/virtual/2026/poster/148200">High-Dimensional Conditional Independence Testing via Random Projection Aggregation</a>. Poster, 40th Annual Conference on Neural Information Processing Systems (NeurIPS).<a class="bib-link reference external" href="https://github.com/TJ-cyber-kkk/rp-ci/tree/878b61b8642e34835db601708edb966b9bc637a6">Code</a><a class="bib-download" href="bib/rpgcm.bib" download data-bibtex="@misc{rpgcm,&#10;    author = &quot;Jin, Dian and Chen, Zirui and Li, Ting and Teng, Jiaye&quot;,&#10;    title = &quot;High-Dimensional Conditional Independence Testing via Random Projection Aggregation&quot;,&#10;    year = &quot;2026&quot;,&#10;    url = &quot;https://neurips.cc/virtual/2026/poster/148200&quot;,&#10;    note = &quot;Poster, 40th Annual Conference on Neural Information Processing Systems ({NeurIPS})&quot;&#10;}&#10;" aria-label="Download BibTeX for High-Dimensional Conditional Independence Testing via Random Projection Aggregation">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-likelihood" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>13<span class="fn-bracket">]</span></span>
+<p>Katsevich, E. &amp; Ramdas, A. (2022). <a class="bib-title reference external" href="https://doi.org/10.1214/22-EJS2085">On the power of conditional independence testing under model-X</a>. <em>Electronic Journal of Statistics</em>, <em>16</em>(2), 6348–6394.<a class="bib-download" href="bib/likelihood.bib" download data-bibtex="@article{likelihood,&#10;    author = &quot;Katsevich, Eugene and Ramdas, Aaditya&quot;,&#10;    title = &quot;On the power of conditional independence testing under {model-X}&quot;,&#10;    journal = &quot;Electronic Journal of Statistics&quot;,&#10;    volume = &quot;16&quot;,&#10;    number = &quot;2&quot;,&#10;    year = &quot;2022&quot;,&#10;    pages = &quot;6348--6394&quot;,&#10;    doi = &quot;10.1214/22-EJS2085&quot;&#10;}&#10;" aria-label="Download BibTeX for On the power of conditional independence testing under model-X">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-kendall" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>14<span class="fn-bracket">]</span></span>
+<p>Kendall, M. G. (1945). <a class="bib-title reference external" href="https://doi.org/10.1093/biomet/33.3.239">The Treatment of Ties in Ranking Problems</a>. <em>Biometrika</em>, <em>33</em>(3), 239–251.<a class="bib-download" href="bib/kendall.bib" download data-bibtex="@article{kendall,&#10;    author = &quot;Kendall, M. G.&quot;,&#10;    title = &quot;The Treatment of Ties in Ranking Problems&quot;,&#10;    journal = &quot;Biometrika&quot;,&#10;    volume = &quot;33&quot;,&#10;    number = &quot;3&quot;,&#10;    year = &quot;1945&quot;,&#10;    pages = &quot;239--251&quot;,&#10;    doi = &quot;10.1093/biomet/33.3.239&quot;&#10;}&#10;" aria-label="Download BibTeX for The Treatment of Ties in Ranking Problems">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-dcrt" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>15<span class="fn-bracket">]</span></span>
+<p>Liu, M., Katsevich, E., Janson, L., &amp; Ramdas, A. (2022). <a class="bib-title reference external" href="https://doi.org/10.1093/biomet/asab039">Fast and Powerful Conditional Randomization Testing via Distillation</a>. <em>Biometrika</em>, <em>109</em>(2), 277–293.<a class="bib-download" href="bib/dcrt.bib" download data-bibtex="@article{dcrt,&#10;    author = &quot;Liu, Molei and Katsevich, Eugene and Janson, Lucas and Ramdas, Aaditya&quot;,&#10;    title = &quot;Fast and Powerful Conditional Randomization Testing via Distillation&quot;,&#10;    journal = &quot;Biometrika&quot;,&#10;    volume = &quot;109&quot;,&#10;    number = &quot;2&quot;,&#10;    pages = &quot;277--293&quot;,&#10;    year = &quot;2022&quot;,&#10;    doi = &quot;10.1093/biomet/asab039&quot;&#10;}&#10;" aria-label="Download BibTeX for Fast and Powerful Conditional Randomization Testing via Distillation">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-rsicd" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>16<span class="fn-bracket">]</span></span>
+<p>Lu, X., Wang, B., Zheng, X., &amp; Li, X. (2018). <a class="bib-title reference external" href="https://doi.org/10.1109/TGRS.2017.2776321">Exploring Models and Data for Remote Sensing Image Caption Generation</a>. <em>IEEE Transactions on Geoscience and Remote Sensing</em>, <em>56</em>(4), 2183–2195.<a class="bib-download" href="bib/rsicd.bib" download data-bibtex="@article{rsicd,&#10;    author = &quot;Lu, Xiaoqiang and Wang, Binqiang and Zheng, Xiangtao and Li, Xuelong&quot;,&#10;    title = &quot;Exploring Models and Data for Remote Sensing Image Caption Generation&quot;,&#10;    journal = &quot;IEEE Transactions on Geoscience and Remote Sensing&quot;,&#10;    year = &quot;2018&quot;,&#10;    volume = &quot;56&quot;,&#10;    number = &quot;4&quot;,&#10;    pages = &quot;2183--2195&quot;,&#10;    doi = &quot;10.1109/TGRS.2017.2776321&quot;&#10;}&#10;" aria-label="Download BibTeX for Exploring Models and Data for Remote Sensing Image Caption Generation">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-pcm" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>17<span class="fn-bracket">]</span></span>
+<p>Lundborg, A. R., Kim, I., Shah, R. D., &amp; Samworth, R. J. (2024). <a class="bib-title reference external" href="https://doi.org/10.1214/24-AOS2447">The projected covariance measure for assumption-lean variable significance testing</a>. <em>The Annals of Statistics</em>, <em>52</em>(6), 2851–2878.<a class="bib-download" href="bib/pcm.bib" download data-bibtex="@article{pcm,&#10;    author = &quot;Lundborg, Anton Rask and Kim, Ilmun and Shah, Rajen D. and Samworth, Richard J.&quot;,&#10;    title = &quot;The projected covariance measure for assumption-lean variable significance testing&quot;,&#10;    year = &quot;2024&quot;,&#10;    url = &quot;https://arxiv.org/abs/2211.02039&quot;,&#10;    journal = &quot;The Annals of Statistics&quot;,&#10;    doi = &quot;10.1214/24-AOS2447&quot;,&#10;    volume = &quot;52&quot;,&#10;    number = &quot;6&quot;,&#10;    pages = &quot;2851--2878&quot;&#10;}&#10;" aria-label="Download BibTeX for The projected covariance measure for assumption-lean variable significance testing">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-ghcm" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>18<span class="fn-bracket">]</span></span>
+<p>Lundborg, A. R., Shah, R. D., &amp; Peters, J. (2022). <a class="bib-title reference external" href="https://doi.org/10.1111/rssb.12544">Conditional Independence Testing in Hilbert Spaces with Applications to Functional Data Analysis</a>. <em>Journal of the Royal Statistical Society Series B: Statistical Methodology</em>, <em>84</em>(5), 1821–1850.<a class="bib-download" href="bib/ghcm.bib" download data-bibtex="@article{ghcm,&#10;    author = &quot;Lundborg, Anton Rask and Shah, Rajen D. and Peters, Jonas&quot;,&#10;    title = &quot;Conditional Independence Testing in {Hilbert} Spaces with Applications to Functional Data Analysis&quot;,&#10;    year = &quot;2022&quot;,&#10;    url = &quot;https://academic.oup.com/jrsssb/article/84/5/1821/7072972&quot;,&#10;    journal = &quot;Journal of the Royal Statistical Society Series B: Statistical Methodology&quot;,&#10;    doi = &quot;10.1111/rssb.12544&quot;,&#10;    volume = &quot;84&quot;,&#10;    number = &quot;5&quot;,&#10;    pages = &quot;1821--1850&quot;&#10;}&#10;" aria-label="Download BibTeX for Conditional Independence Testing in Hilbert Spaces with Applications to Functional Data Analysis">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-kcm" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>19<span class="fn-bracket">]</span></span>
+<p>Muandet, K., Jitkrittum, W., &amp; Kübler, J. (2020). <a class="bib-title reference external" href="https://proceedings.mlr.press/v124/muandet20a.html">Kernel Conditional Moment Test via Maximum Moment Restriction</a>. <em>Proceedings of the 36th Conference on Uncertainty in Artificial Intelligence</em>, Proceedings of Machine Learning Research, <em>124</em>, 41–50.<a class="bib-download" href="bib/kcm.bib" download data-bibtex="@inproceedings{kcm,&#10;    author = &quot;Muandet, Krikamol and Jitkrittum, Wittawat and Kübler, Jonas&quot;,&#10;    editor = &quot;Peters, Jonas and Sontag, David&quot;,&#10;    title = &quot;Kernel Conditional Moment Test via Maximum Moment Restriction&quot;,&#10;    booktitle = &quot;Proceedings of the 36th Conference on Uncertainty in Artificial Intelligence&quot;,&#10;    series = &quot;Proceedings of Machine Learning Research&quot;,&#10;    volume = &quot;124&quot;,&#10;    year = &quot;2020&quot;,&#10;    pages = &quot;41--50&quot;,&#10;    publisher = &quot;PMLR&quot;,&#10;    url = &quot;https://proceedings.mlr.press/v124/muandet20a.html&quot;&#10;}&#10;" aria-label="Download BibTeX for Kernel Conditional Moment Test via Maximum Moment Restriction">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-brighter" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>20<span class="fn-bracket">]</span></span>
+<p>Muhammad, S. H., Ousidhoum, N., Abdulmumin, I., Wahle, J. P., Ruas, T., Beloucif, M., et al. (2025). <a class="bib-title reference external" href="https://doi.org/10.18653/v1/2025.acl-long.436">BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages</a>. <em>Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)</em>, 8895–8916.<a class="bib-download" href="bib/brighter.bib" download data-bibtex="@inproceedings{brighter,&#10;    author = &quot;Muhammad, Shamsuddeen Hassan and Ousidhoum, Nedjma and Abdulmumin, Idris and Wahle, Jan Philip and Ruas, Terry and Beloucif, Meriem and de Kock, Christine and Surange, Nirmal and Teodorescu, Daniela and Ahmad, Ibrahim Said and Adelani, David Ifeoluwa and Aji, Alham Fikri and Ali, Felermino D. M. A. and Alimova, Ilseyar and Araujo, Vladimir and Babakov, Nikolay and Baes, Naomi and Bucur, Ana-Maria and Bukula, Andiswa and Cao, Guanqun and Tufiño, Rodrigo and Chevi, Rendi and Chukwuneke, Chiamaka Ijeoma and Ciobotaru, Alexandra and Dementieva, Daryna and Gadanya, Murja Sani and Geislinger, Robert and Gipp, Bela and Hourrane, Oumaima and Ignat, Oana and Lawan, Falalu Ibrahim and Mabuya, Rooweither and Mahendra, Rahmad and Marivate, Vukosi and Panchenko, Alexander and Piper, Andrew and Ferreira, Charles Henrique Porto and Protasov, Vitaly and Rutunda, Samuel and Shrivastava, Manish and Udrea, Aura Cristina and Wanzare, Lilian Diana Awuor and Wu, Sophie and Wunderlich, Florian Valentin and Zhafran, Hanif Muhammad and Zhang, Tianhui and Zhou, Yi and Mohammad, Saif M.&quot;,&#10;    editor = &quot;Che, Wanxiang and Nabende, Joyce and Shutova, Ekaterina and Pilehvar, Mohammad Taher&quot;,&#10;    title = &quot;{BRIGHTER}: {BRI}dging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages&quot;,&#10;    booktitle = &quot;Proceedings of the 63rd Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)&quot;,&#10;    month = &quot;July&quot;,&#10;    year = &quot;2025&quot;,&#10;    address = &quot;Vienna, Austria&quot;,&#10;    publisher = &quot;Association for Computational Linguistics&quot;,&#10;    url = &quot;https://aclanthology.org/2025.acl-long.436/&quot;,&#10;    doi = &quot;10.18653/v1/2025.acl-long.436&quot;,&#10;    pages = &quot;8895--8916&quot;&#10;}&#10;" aria-label="Download BibTeX for BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-pearson" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>21<span class="fn-bracket">]</span></span>
+<p>Pearson, K. (1896). <a class="bib-title reference external" href="https://doi.org/10.1098/rsta.1896.0007">VII. Mathematical contributions to the theory of evolution. III. Regression, heredity, and panmixia</a>. <em>Philosophical Transactions of the Royal Society of London. Series A, Containing Papers of a Mathematical or Physical Character</em>, <em>187</em>, 253–318.<a class="bib-download" href="bib/pearson.bib" download data-bibtex="@article{pearson,&#10;    author = &quot;Pearson, Karl&quot;,&#10;    title = &quot;VII. Mathematical contributions to the theory of evolution. {III}. Regression, heredity, and panmixia&quot;,&#10;    journal = &quot;Philosophical Transactions of the Royal Society of London. Series A, Containing Papers of a Mathematical or Physical Character&quot;,&#10;    volume = &quot;187&quot;,&#10;    year = &quot;1896&quot;,&#10;    pages = &quot;253--318&quot;,&#10;    doi = &quot;10.1098/rsta.1896.0007&quot;&#10;}&#10;" aria-label="Download BibTeX for VII. Mathematical contributions to the theory of evolution. III. Regression, heredity, and panmixia">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-splitkci" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>22<span class="fn-bracket">]</span></span>
+<p>Pogodin, R., Schrab, A., Li, Y., Sutherland, D. J., &amp; Gretton, A. (2025). <a class="bib-title reference external" href="https://arxiv.org/abs/2402.13196v2">Practical Kernel Tests of Conditional Independence</a>. arXiv:2402.13196v2, revised 19 September 2025.<a class="bib-download" href="bib/splitkci.bib" download data-bibtex="@misc{splitkci,&#10;    author = &quot;Pogodin, Roman and Schrab, Antonin and Li, Yazhe and Sutherland, Danica J. and Gretton, Arthur&quot;,&#10;    title = &quot;Practical Kernel Tests of Conditional Independence&quot;,&#10;    year = &quot;2025&quot;,&#10;    eprint = &quot;2402.13196v2&quot;,&#10;    archivePrefix = &quot;arXiv&quot;,&#10;    url = &quot;https://arxiv.org/abs/2402.13196v2&quot;,&#10;    note = &quot;arXiv:2402.13196v2, revised 19 September 2025&quot;&#10;}&#10;" aria-label="Download BibTeX for Practical Kernel Tests of Conditional Independence">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-rbpt" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>23<span class="fn-bracket">]</span></span>
+<p>Polo, F. M., Sun, Y., &amp; Banerjee, M. (2023). <a class="bib-title reference external" href="https://doi.org/10.52202/075280-2553">Conditional Independence Testing under Misspecified Inductive Biases</a>. <em>Advances in Neural Information Processing Systems</em>, <em>36</em>, 58577–58612.<a class="bib-download" href="bib/rbpt.bib" download data-bibtex="@inproceedings{rbpt,&#10;    author = &quot;Polo, Felipe Maia and Sun, Yuekai and Banerjee, Moulinath&quot;,&#10;    title = &quot;Conditional Independence Testing under Misspecified Inductive Biases&quot;,&#10;    booktitle = &quot;Advances in Neural Information Processing Systems&quot;,&#10;    volume = &quot;36&quot;,&#10;    year = &quot;2023&quot;,&#10;    pages = &quot;58577--58612&quot;,&#10;    doi = &quot;10.52202/075280-2553&quot;&#10;}&#10;" aria-label="Download BibTeX for Conditional Independence Testing under Misspecified Inductive Biases">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-cmi" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>24<span class="fn-bracket">]</span></span>
+<p>Popescu, O.-I., Gerhardus, A., Rabel, M., &amp; Runge, J. (2025). <a class="bib-title reference external" href="https://proceedings.mlr.press/v275/popescu25a.html">Non-parametric Conditional Independence Testing for Mixed Continuous-Categorical Variables: A Novel Method and Numerical Evaluation</a>. <em>Proceedings of the Fourth Conference on Causal Learning and Reasoning</em>, Proceedings of Machine Learning Research, <em>275</em>, 406–450.<a class="bib-download" href="bib/cmi.bib" download data-bibtex="@inproceedings{cmi,&#10;    author = &quot;Popescu, Oana-Iuliana and Gerhardus, Andreas and Rabel, Martin and Runge, Jakob&quot;,&#10;    title = &quot;Non-parametric Conditional Independence Testing for Mixed Continuous-Categorical Variables: A Novel Method and Numerical Evaluation&quot;,&#10;    booktitle = &quot;Proceedings of the Fourth Conference on Causal Learning and Reasoning&quot;,&#10;    series = &quot;Proceedings of Machine Learning Research&quot;,&#10;    volume = &quot;275&quot;,&#10;    year = &quot;2025&quot;,&#10;    pages = &quot;406--450&quot;,&#10;    publisher = &quot;PMLR&quot;,&#10;    url = &quot;https://proceedings.mlr.press/v275/popescu25a.html&quot;&#10;}&#10;" aria-label="Download BibTeX for Non-parametric Conditional Independence Testing for Mixed Continuous-Categorical Variables: A Novel Method and Numerical Evaluation">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-pascal" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>25<span class="fn-bracket">]</span></span>
+<p>Rashtchian, C., Young, P., Hodosh, M., &amp; Hockenmaier, J. (2010). <a class="bib-title reference external" href="https://aclanthology.org/W10-0721/">Collecting Image Annotations Using Amazon's Mechanical Turk</a>. <em>Proceedings of the NAACL HLT 2010 Workshop on Creating Speech and Language Data with Amazon's Mechanical Turk</em>, 139–147.<a class="bib-download" href="bib/pascal.bib" download data-bibtex="@inproceedings{pascal,&#10;    author = &quot;Rashtchian, Cyrus and Young, Peter and Hodosh, Micah and Hockenmaier, Julia&quot;,&#10;    title = &quot;Collecting Image Annotations Using {Amazon&#x27;s Mechanical Turk}&quot;,&#10;    booktitle = &quot;Proceedings of the {NAACL HLT} 2010 Workshop on Creating Speech and Language Data with {Amazon&#x27;s Mechanical Turk}&quot;,&#10;    year = &quot;2010&quot;,&#10;    month = &quot;June&quot;,&#10;    address = &quot;Los Angeles&quot;,&#10;    pages = &quot;139--147&quot;,&#10;    publisher = &quot;Association for Computational Linguistics&quot;,&#10;    url = &quot;https://aclanthology.org/W10-0721/&quot;&#10;}&#10;" aria-label="Download BibTeX for Collecting Image Annotations Using Amazon&#x27;s Mechanical Turk">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-wgcm" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>26<span class="fn-bracket">]</span></span>
+<p>Scheidegger, C., Hörrmann, J., &amp; Bühlmann, P. (2022). <a class="bib-title reference external" href="https://jmlr.org/papers/v23/21-1328.html">The Weighted Generalised Covariance Measure</a>. <em>Journal of Machine Learning Research</em>, <em>23</em>(273), 1–68.<a class="bib-download" href="bib/wgcm.bib" download data-bibtex="@article{wgcm,&#10;    author = &quot;Scheidegger, Cyrill and Hörrmann, Julia and Bühlmann, Peter&quot;,&#10;    title = &quot;The Weighted Generalised Covariance Measure&quot;,&#10;    year = &quot;2022&quot;,&#10;    url = &quot;https://jmlr.org/papers/v23/21-1328.html&quot;,&#10;    journal = &quot;Journal of Machine Learning Research&quot;,&#10;    volume = &quot;23&quot;,&#10;    number = &quot;273&quot;,&#10;    pages = &quot;1--68&quot;&#10;}&#10;" aria-label="Download BibTeX for The Weighted Generalised Covariance Measure">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-betting" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>27<span class="fn-bracket">]</span></span>
+<p>Shaer, S., Maman, G., &amp; Romano, Y. (2023). <a class="bib-title reference external" href="https://proceedings.mlr.press/v206/shaer23a.html">Model-X Sequential Testing for Conditional Independence via Testing by Betting</a>. <em>Proceedings of the 26th International Conference on Artificial Intelligence and Statistics</em>, Proceedings of Machine Learning Research, <em>206</em>, 2054–2086.<a class="bib-download" href="bib/betting.bib" download data-bibtex="@inproceedings{betting,&#10;    author = &quot;Shaer, Shalev and Maman, Gal and Romano, Yaniv&quot;,&#10;    title = &quot;{Model-X} Sequential Testing for Conditional Independence via Testing by Betting&quot;,&#10;    booktitle = &quot;Proceedings of the 26th International Conference on Artificial Intelligence and Statistics&quot;,&#10;    series = &quot;Proceedings of Machine Learning Research&quot;,&#10;    volume = &quot;206&quot;,&#10;    year = &quot;2023&quot;,&#10;    pages = &quot;2054--2086&quot;,&#10;    publisher = &quot;PMLR&quot;,&#10;    url = &quot;https://proceedings.mlr.press/v206/shaer23a.html&quot;&#10;}&#10;" aria-label="Download BibTeX for Model-X Sequential Testing for Conditional Independence via Testing by Betting">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-gcm" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>28<span class="fn-bracket">]</span></span>
+<p>Shah, R. D. &amp; Peters, J. (2020). <a class="bib-title reference external" href="https://doi.org/10.1214/19-AOS1857">The hardness of conditional independence testing and the generalised covariance measure</a>. <em>The Annals of Statistics</em>, <em>48</em>(3), 1514–1538.<a class="bib-download" href="bib/gcm.bib" download data-bibtex="@article{gcm,&#10;    author = &quot;Shah, Rajen D. and Peters, Jonas&quot;,&#10;    title = &quot;The hardness of conditional independence testing and the generalised covariance measure&quot;,&#10;    year = &quot;2020&quot;,&#10;    url = &quot;https://arxiv.org/abs/1804.07203&quot;,&#10;    journal = &quot;The Annals of Statistics&quot;,&#10;    doi = &quot;10.1214/19-AOS1857&quot;,&#10;    volume = &quot;48&quot;,&#10;    number = &quot;3&quot;,&#10;    pages = &quot;1514--1538&quot;&#10;}&#10;" aria-label="Download BibTeX for The hardness of conditional independence testing and the generalised covariance measure">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-spearman" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>29<span class="fn-bracket">]</span></span>
+<p>Spearman, C. (1904). <a class="bib-title reference external" href="https://doi.org/10.2307/1412159">The Proof and Measurement of Association between Two Things</a>. <em>The American Journal of Psychology</em>, <em>15</em>(1), 72–101.<a class="bib-download" href="bib/spearman.bib" download data-bibtex="@article{spearman,&#10;    author = &quot;Spearman, C.&quot;,&#10;    title = &quot;The Proof and Measurement of Association between Two Things&quot;,&#10;    journal = &quot;The American Journal of Psychology&quot;,&#10;    volume = &quot;15&quot;,&#10;    number = &quot;1&quot;,&#10;    year = &quot;1904&quot;,&#10;    pages = &quot;72--101&quot;,&#10;    doi = &quot;10.2307/1412159&quot;&#10;}&#10;" aria-label="Download BibTeX for The Proof and Measurement of Association between Two Things">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-blitz" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>30<span class="fn-bracket">]</span></span>
+<p>Strobl, E. V. (2026). <a class="bib-title reference external" href="https://arxiv.org/abs/2606.18011v2">Fast Nonparametric Conditional Independence Testing via Two-Stage Regression</a>. <em>arXiv preprint 2606.18011v2</em>.<a class="bib-link reference external" href="https://github.com/ericstrobl/BLITZ/tree/cc72285b1cc8d5581ae9e5faacf8cbcf1edc626c">Code</a><a class="bib-download" href="bib/blitz.bib" download data-bibtex="@misc{blitz,&#10;    author = &quot;Strobl, Eric V.&quot;,&#10;    title = &quot;Fast Nonparametric Conditional Independence Testing via Two-Stage Regression&quot;,&#10;    year = &quot;2026&quot;,&#10;    howpublished = &quot;arXiv preprint 2606.18011v2&quot;,&#10;    url = &quot;https://arxiv.org/abs/2606.18011v2&quot;&#10;}&#10;" aria-label="Download BibTeX for Fast Nonparametric Conditional Independence Testing via Two-Stage Regression">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-rcit" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>31<span class="fn-bracket">]</span></span>
+<p>Strobl, E. V., Zhang, K., &amp; Visweswaran, S. (2019). <a class="bib-title reference external" href="https://doi.org/10.1515/jci-2018-0017">Approximate Kernel-Based Conditional Independence Tests for Fast Non-Parametric Causal Discovery</a>. <em>Journal of Causal Inference</em>, <em>7</em>(1), Article 20180017.<a class="bib-link reference external" href="https://github.com/ericstrobl/RCIT/tree/7a7fb2be17ca6d8c657c750d435032824d1111a9">Code</a><a class="bib-download" href="bib/rcit.bib" download data-bibtex="@article{rcit,&#10;    author = &quot;Strobl, Eric V. and Zhang, Kun and Visweswaran, Shyam&quot;,&#10;    title = &quot;Approximate Kernel-Based Conditional Independence Tests for Fast Non-Parametric Causal Discovery&quot;,&#10;    year = &quot;2019&quot;,&#10;    url = &quot;https://arxiv.org/abs/1702.03877&quot;,&#10;    journal = &quot;Journal of Causal Inference&quot;,&#10;    doi = &quot;10.1515/jci-2018-0017&quot;,&#10;    volume = &quot;7&quot;,&#10;    number = &quot;1&quot;,&#10;    note = &quot;Article 20180017&quot;&#10;}&#10;" aria-label="Download BibTeX for Approximate Kernel-Based Conditional Independence Tests for Fast Non-Parametric Causal Discovery">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-dcov" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>32<span class="fn-bracket">]</span></span>
+<p>Székely, G. J., Rizzo, M. L., &amp; Bakirov, N. K. (2007). <a class="bib-title reference external" href="https://doi.org/10.1214/009053607000000505">Measuring and Testing Dependence by Correlation of Distances</a>. <em>The Annals of Statistics</em>, <em>35</em>(6), 2769–2794.<a class="bib-download" href="bib/dcov.bib" download data-bibtex="@article{dcov,&#10;    author = &quot;Székely, Gábor J. and Rizzo, Maria L. and Bakirov, Nail K.&quot;,&#10;    title = &quot;Measuring and Testing Dependence by Correlation of Distances&quot;,&#10;    journal = &quot;The Annals of Statistics&quot;,&#10;    volume = &quot;35&quot;,&#10;    number = &quot;6&quot;,&#10;    pages = &quot;2769--2794&quot;,&#10;    year = &quot;2007&quot;,&#10;    doi = &quot;10.1214/009053607000000505&quot;&#10;}&#10;" aria-label="Download BibTeX for Measuring and Testing Dependence by Correlation of Distances">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-hrt" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>33<span class="fn-bracket">]</span></span>
+<p>Tansey, W., Veitch, V., Zhang, H., Rabadan, R., &amp; Blei, D. M. (2022). <a class="bib-title reference external" href="https://doi.org/10.1080/10618600.2021.1923520">The Holdout Randomization Test for Feature Selection in Black Box Models</a>. <em>Journal of Computational and Graphical Statistics</em>, <em>31</em>(1), 151–162.<a class="bib-download" href="bib/hrt.bib" download data-bibtex="@article{hrt,&#10;    author = &quot;Tansey, Wesley and Veitch, Victor and Zhang, Haoran and Rabadan, Raul and Blei, David M.&quot;,&#10;    title = &quot;The Holdout Randomization Test for Feature Selection in Black Box Models&quot;,&#10;    journal = &quot;Journal of Computational and Graphical Statistics&quot;,&#10;    volume = &quot;31&quot;,&#10;    number = &quot;1&quot;,&#10;    pages = &quot;151--162&quot;,&#10;    year = &quot;2022&quot;,&#10;    doi = &quot;10.1080/10618600.2021.1923520&quot;&#10;}&#10;" aria-label="Download BibTeX for The Holdout Randomization Test for Feature Selection in Black Box Models">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-powerkci" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>34<span class="fn-bracket">]</span></span>
+<p>Wang, W., Gong, M., Huang, B., Bailey, J., Han, B., Zhang, K., &amp; Liu, F. (2025). <a class="bib-title reference external" href="https://doi.org/10.52202/085713-1650">Practical Kernel Selection for Kernel-based Conditional Independence Test</a>. <em>Advances in Neural Information Processing Systems 38</em>.<a class="bib-link reference external" href="https://github.com/wenjiewang3/PowerKCI/blob/c8c01af2885ca8b9b01e03f589dd92078e709844/PowerKCIModel.py">Code</a><a class="bib-download" href="bib/powerkci.bib" download data-bibtex="@inproceedings{powerkci,&#10;    author = &quot;Wang, Wenjie and Gong, Mingming and Huang, Biwei and Bailey, James and Han, Bo and Zhang, Kun and Liu, Feng&quot;,&#10;    title = &quot;Practical Kernel Selection for Kernel-based Conditional Independence Test&quot;,&#10;    year = &quot;2025&quot;,&#10;    url = &quot;https://proceedings.neurips.cc/paper\_files/paper/2025/hash/466a8a8ae45c488b2bd312699ba1e5ee-Abstract-Conference.html&quot;,&#10;    booktitle = &quot;Advances in Neural Information Processing Systems 38&quot;,&#10;    doi = &quot;10.52202/085713-1650&quot;&#10;}&#10;" aria-label="Download BibTeX for Practical Kernel Selection for Kernel-based Conditional Independence Test">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-cdcov" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>35<span class="fn-bracket">]</span></span>
+<p>Wang, X., Pan, W., Hu, W., Tian, Y., &amp; Zhang, H. (2015). <a class="bib-title reference external" href="https://doi.org/10.1080/01621459.2014.993081">Conditional Distance Correlation</a>. <em>Journal of the American Statistical Association</em>, <em>110</em>(512), 1726–1734.<a class="bib-download" href="bib/cdcov.bib" download data-bibtex="@article{cdcov,&#10;    author = &quot;Wang, Xueqin and Pan, Wenliang and Hu, Wenhao and Tian, Yuan and Zhang, Heping&quot;,&#10;    title = &quot;Conditional Distance Correlation&quot;,&#10;    journal = &quot;Journal of the American Statistical Association&quot;,&#10;    volume = &quot;110&quot;,&#10;    number = &quot;512&quot;,&#10;    pages = &quot;1726--1734&quot;,&#10;    year = &quot;2015&quot;,&#10;    doi = &quot;10.1080/01621459.2014.993081&quot;&#10;}&#10;" aria-label="Download BibTeX for Conditional Distance Correlation">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-flickr" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>36<span class="fn-bracket">]</span></span>
+<p>Young, P., Lai, A., Hodosh, M., &amp; Hockenmaier, J. (2014). <a class="bib-title reference external" href="https://doi.org/10.1162/tacl_a_00166">From image descriptions to visual denotations: New similarity metrics for semantic inference over event descriptions</a>. <em>Transactions of the Association for Computational Linguistics</em>, <em>2</em>, 67–78.<a class="bib-download" href="bib/flickr.bib" download data-bibtex="@article{flickr,&#10;    author = &quot;Young, Peter and Lai, Alice and Hodosh, Micah and Hockenmaier, Julia&quot;,&#10;    title = &quot;From image descriptions to visual denotations: New similarity metrics for semantic inference over event descriptions&quot;,&#10;    journal = &quot;Transactions of the Association for Computational Linguistics&quot;,&#10;    volume = &quot;2&quot;,&#10;    year = &quot;2014&quot;,&#10;    pages = &quot;67--78&quot;,&#10;    doi = &quot;10.1162/tacl\_a\_00166&quot;,&#10;    url = &quot;https://aclanthology.org/Q14-1006/&quot;&#10;}&#10;" aria-label="Download BibTeX for From image descriptions to visual denotations: New similarity metrics for semantic inference over event descriptions">BibTeX</a></p>
+</div>
+<div class="citation bib-entry" id="ref-kci" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>37<span class="fn-bracket">]</span></span>
+<p>Zhang, K., Peters, J., Janzing, D., &amp; Schölkopf, B. (2011). <a class="bib-title reference external" href="https://webdav.tuebingen.mpg.de/causality/UAI11_KCItest.pdf">Kernel-based Conditional Independence Test and Application in Causal Discovery</a>. <em>Proceedings of the 27th Conference on Uncertainty in Artificial Intelligence</em>, 804–813.<a class="bib-download" href="bib/kci.bib" download data-bibtex="@inproceedings{kci,&#10;    author = &quot;Zhang, Kun and Peters, Jonas and Janzing, Dominik and Schölkopf, Bernhard&quot;,&#10;    title = &quot;Kernel-based Conditional Independence Test and Application in Causal Discovery&quot;,&#10;    year = &quot;2011&quot;,&#10;    url = &quot;https://webdav.tuebingen.mpg.de/causality/UAI11\_KCItest.pdf&quot;,&#10;    booktitle = &quot;Proceedings of the 27th Conference on Uncertainty in Artificial Intelligence&quot;,&#10;    pages = &quot;804--813&quot;&#10;}&#10;" aria-label="Download BibTeX for Kernel-based Conditional Independence Test and Application in Causal Discovery">BibTeX</a></p>
+</div>
+</div>
+</div>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="license.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">MIT License</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="citation.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">How to cite</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2027, Jianting Feng
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer no-toc">
+      
+      
+      
+    </aside>
+  </div>
+</div><script src="_static/documentation_options.js?v=d74eeac8"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/catalog.js?v=aa388f33"></script>
+    </body>
+</html>

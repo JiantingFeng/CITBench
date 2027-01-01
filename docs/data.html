@@ -1,0 +1,566 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="./">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="search" title="Search" href="search.html"><link rel="next" title="Method catalog" href="catalog.html"><link rel="prev" title="Build a dataset" href="example-06_dataset.html">
+
+    <link rel="shortcut icon" href="_static/mark.svg"><!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
+        <title>Data and models - CITBench</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="_static/katex/katex.min.css?v=faa0104d" />
+    <link rel="stylesheet" type="text/css" href="_static/manual.css?v=eff83d78" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-brand-primary: #222222;
+  --color-brand-content: #222222;
+  --color-background-secondary: #f6f6f5;
+  --color-foreground-primary: #171717;
+  --color-foreground-secondary: #505050;
+  --color-link: #222222;
+  --color-background-border: #e4e1db;
+  --color-link--hover: #694d00;
+  --font-stack: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #ffdc60;
+  --color-brand-content: #ffdc60;
+  --color-background-primary: #181818;
+  --color-background-secondary: #111111;
+  --color-link: #ffdc60;
+  --color-link--hover: #ffefb3;
+  --font-stack: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #ffdc60;
+  --color-brand-content: #ffdc60;
+  --color-background-primary: #181818;
+  --color-background-secondary: #111111;
+  --color-link: #ffdc60;
+  --color-link--hover: #ffefb3;
+  --font-stack: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="index.html"><div class="brand">CITBench</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="index.html">
+  
+  <span class="sidebar-brand-text">CITBench</span>
+  
+</a><form class="sidebar-search-container" method="get" action="search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <p class="caption" role="heading"><span class="caption-text">Get started</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="quickstart.html">Quick start</a></li>
+<li class="toctree-l1"><a class="reference internal" href="example-first_test.html">First tutorial</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Dataset construction</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="real-examples.html">Real examples</a></li>
+<li class="toctree-l1"><a class="reference internal" href="laws.html">Sampling laws</a></li>
+<li class="toctree-l1"><a class="reference internal" href="example-06_dataset.html">Build a dataset</a></li>
+<li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Data and models</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Existing tests</span></p>
+<ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="catalog.html">Method catalog</a><input aria-label="Toggle navigation of Method catalog" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="observed.html">Observed data only</a></li>
+<li class="toctree-l2"><a class="reference internal" href="response.html">Known response law</a></li>
+<li class="toctree-l2"><a class="reference internal" href="assisted.html">Additional inputs</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="continuous.html">Continuous scores</a></li>
+<li class="toctree-l1"><a class="reference internal" href="calibration.html">Calibration</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Custom tests</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="methods.html">Connect a test</a></li>
+<li class="toctree-l1"><a class="reference internal" href="example-07_test.html">Build a test</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Evaluate</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="interpret.html">Read the results</a></li>
+<li class="toctree-l1"><a class="reference internal" href="gallery.html">Plot gallery</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reproduce.html">Reproducibility</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="examples.html">Notebooks</a><input aria-label="Toggle navigation of Notebooks" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="example-00_reproduce.html">Reproducibility check</a></li>
+<li class="toctree-l2"><a class="reference internal" href="example-01_compare.html">Custom tests</a></li>
+<li class="toctree-l2"><a class="reference internal" href="example-02_continuous.html">Continuous panels</a></li>
+<li class="toctree-l2"><a class="reference internal" href="example-03_thesis.html">Archive replay</a></li>
+<li class="toctree-l2"><a class="reference internal" href="example-04_plots.html">Diagnostic plots</a></li>
+<li class="toctree-l2"><a class="reference internal" href="example-05_calibration.html">Calibration</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Reference</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="api.html">Python API</a></li>
+<li class="toctree-l1"><a class="reference internal" href="cli.html">Command line</a></li>
+<li class="toctree-l1"><a class="reference internal" href="citation.html">How to cite</a></li>
+<li class="toctree-l1"><a class="reference internal" href="references.html">References</a></li>
+<li class="toctree-l1"><a class="reference internal" href="license.html">MIT License</a></li>
+</ul>
+
+</div>
+</div>
+
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section class="tex2jax_ignore mathjax_ignore" id="data-and-models">
+<h1>Data and models<a class="headerlink" href="#data-and-models" title="Link to this heading">¶</a></h1>
+<div class="keypoint docutils container">
+<p><strong>Simulations need no downloads.</strong> Choose <code class="docutils literal notranslate"><span class="pre">sim384</span></code> or <code class="docutils literal notranslate"><span class="pre">sim1024</span></code> to start. New encodings define a new benchmark. Exact real-data replay requires the original inputs.</p>
+</div>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Design</p></th>
+<th class="head"><p>Inputs for a new test</p></th>
+<th class="head"><p>Available reference comparisons</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">sim384</span></code>, <code class="docutils literal notranslate"><span class="pre">sim1024</span></code></p></td>
+<td><p>None</p></td>
+<td><p>Six continuous-panel procedures</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">arxiv</span></code>, <code class="docutils literal notranslate"><span class="pre">coco</span></code></p></td>
+<td><p>Pinned two-view MiniLM or CLIP RN50 input</p></td>
+<td><p>Same six procedures</p></td>
+</tr>
+<tr class="row-even"><td><p>12 binary designs listed by <code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">run</span> <span class="pre">--locked</span> <span class="pre">citbench</span> <span class="pre">list</span></code></p></td>
+<td><p>Pinned per-design NPZ containing the original vectors, trial indices and labels</p></td>
+<td><p>55 configurations across six datasets</p></td>
+</tr>
+<tr class="row-odd"><td><p>New image, text or custom bank</p></td>
+<td><p>COCO 2017 and CLIP RN50, grouped JSONL and MiniLM or MPNet, or your own encoded arrays</p></td>
+<td><p>Run registered callables together</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>uv<span class="w"> </span>run<span class="w"> </span>--locked<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>citbench<span class="w"> </span>--bank<span class="w"> </span>text.npz<span class="w"> </span>--method<span class="w"> </span>my_method:my_test<span class="w"> </span>--out<span class="w"> </span>runs/text
+uv<span class="w"> </span>run<span class="w"> </span>--locked<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>citbench<span class="w"> </span>--panel<span class="w"> </span>coco_balanced<span class="w"> </span>--input<span class="w"> </span>coco_balanced.npz<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--method<span class="w"> </span>my_method:my_test<span class="w"> </span>--out<span class="w"> </span>runs/matched
+</pre></div>
+</div>
+<p>The binary input digests are in <a href="inputs.json" download>inputs.json</a>. Access to the original prepared files is required to evaluate a new method on those exact trials. Re-encoding public media produces a different benchmark. The 55 archived configurations include variants with different information and calibration rules. They are stored decisions at level .05. They cannot be applied to arbitrary new datasets or recalibrated at another level. The package does not claim exhaustive coverage of the CI literature.</p>
+<p><strong>Start with simulation.</strong> The continuous panels <code class="docutils literal notranslate"><span class="pre">sim384</span></code> and <code class="docutils literal notranslate"><span class="pre">sim1024</span></code> run without downloads. Use the real sources below to construct a new benchmark, or obtain the frozen inputs for an exact replay. The package does not grant access to restricted data. Check source terms before downloading, processing or sharing. Store media, text, embeddings and weights outside the source tree.</p>
+<p>For a controlled experiment the sampling unit is a source with its own candidate set. Keep the full conditioning vector Z. X is one candidate selected from that same source. Generate Y according to the experimental design. The original subject category, emotion or facial attribute has unknown population conditional-independence status. Use these recorded labels for observational diagnostics only.</p>
+<section id="prepare-your-own-inputs">
+<h2>Prepare your own inputs<a class="headerlink" href="#prepare-your-own-inputs" title="Link to this heading">¶</a></h2>
+<p>For each source, save its ID, the ordered candidate IDs and the encoder revision. Verify each candidate’s parent ID before encoding. Save the source split, file hashes, preprocessing parameters and feature dtype. Use one row per source, never one independent row per caption. If two positions have the same embedding, retain both positions and their sampling mass.</p>
+<section id="images-and-descriptions">
+<h3>Images and descriptions<a class="headerlink" href="#images-and-descriptions" title="Link to this heading">¶</a></h3>
+<p>Use the <a class="reference external" href="https://github.com/openai/CLIP/tree/d05afc436d78f1c48dc0dbf8e5980a9d471f35f6">OpenAI CLIP implementation</a> with <a class="reference external" href="https://openaipublic.azureedge.net/clip/models/afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762/RN50.pt">RN50 weights</a> for COCO and PASCAL (1,024 coordinates). Use <a class="reference external" href="https://huggingface.co/openai/clip-vit-base-patch32/tree/3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268">CLIP ViT-B/32</a> for Flickr30k and RSICD (512 coordinates). Convert to RGB, use the model’s image processor and tokenizer with 77 positions, evaluate in float32, then L2-normalize individual vectors in float64 for new designs. Record truncation. Keep separate caption vectors even when text is repeated.</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Dataset</p></th>
+<th class="head"><p>What to obtain</p></th>
+<th class="head"><p>How to group and order</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><a class="reference external" href="https://cocodataset.org/#download">COCO 2017 validation</a></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">val2017.zip</span></code> and <code class="docutils literal notranslate"><span class="pre">annotations_trainval2017.zip</span></code></p></td>
+<td><p>Join <code class="docutils literal notranslate"><span class="pre">annotations/captions_val2017.json</span></code> by image ID. Sort captions by annotation ID. The original confirmation cohort has 512 images and 2,561 positions. Its first 128 images each have five captions. The confirmation order requires the original split manifest.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference external" href="https://vision.cs.illinois.edu/pascal-sentences/">PASCAL Sentences</a></p></td>
+<td><p>Save the HTML table and fetch each JPEG relative to the index URL. Credit Rashtchian et al. (2010).</p></td>
+<td><p>Take the first 128 images in table order and the five ordered cells under each. The original HTML SHA-256 is <code class="docutils literal notranslate"><span class="pre">305741eaa392135eb664572bd99648181583ccd7d088b937f028632b936642e3</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference external" href="https://hockenmaier.cs.illinois.edu/DenotationGraph/">Flickr30k</a></p></td>
+<td><p>Obtain permitted JPEGs and the <a class="reference external" href="https://cs.stanford.edu/people/karpathy/deepimagesent/caption_datasets.zip">Karpathy split</a>.</p></td>
+<td><p>In <code class="docutils literal notranslate"><span class="pre">dataset_flickr30k.json</span></code>, retain the 1,000 test images, sort by numeric filename stem and use each five-element raw sentence list in order. The shared comparison uses the first 128. The original law uses frozen integer scores divided by 10⁷. Fresh GPU scores can differ.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference external" href="https://github.com/201528014227051/RSICD_optimal/tree/fc33b4555e4baa4d2f05ff0449479c89da2eeac2">RSICD</a></p></td>
+<td><p>Download <code class="docutils literal notranslate"><span class="pre">dataset_rsicd.json</span></code> and the actual <code class="docutils literal notranslate"><span class="pre">RSICD_images.zip</span></code> through Git LFS.</p></td>
+<td><p>Keep test images with at least three distinct sentences after case folding and collapsing whitespace. Sort the 839 eligible images by <code class="docutils literal notranslate"><span class="pre">imgid</span></code>, take the first 128, and use all five original sentence positions per image. Reuse the first encoding for repeated strings.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Check the files you obtained with the corresponding lines below, from the download directory. The digests identify the research snapshots. A changed source needs a new provenance record.</p>
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>sha256sum<span class="w"> </span>-c<span class="w"> </span><span class="s">&lt;&lt;'COCO'</span>
+<span class="s">4f7e2ccb2866ec5041993c9cf2a952bbed69647b115d0f74da7ce8f4bef82f05  val2017.zip</span>
+<span class="s">113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268  annotations_trainval2017.zip</span>
+<span class="s">COCO</span>
+sha256sum<span class="w"> </span>-c<span class="w"> </span><span class="s">&lt;&lt;'RSICD'</span>
+<span class="s">5e342037d469d074711676bdb9c02b6942a624530b1959d24d2734e68af9cede  dataset_rsicd.json</span>
+<span class="s">0d3ebda15b8b1e5c2754270d38462251e8c61489b54e463e499c978da4b91d10  RSICD</span>_images.zip
+RSICD
+</pre></div>
+</div>
+</section>
+<section id="build-a-coco-bank-with-openai-clip">
+<h3>Build a COCO bank with OpenAI CLIP<a class="headerlink" href="#build-a-coco-bank-with-openai-clip" title="Link to this heading">¶</a></h3>
+<p>Use Python 3.12 with CITBench installed. These optional encoder dependencies are installed separately from the benchmark lock. Use a dedicated checkout for preprocessing. Use <code class="docutils literal notranslate"><span class="pre">uv</span> <span class="pre">run</span> <span class="pre">--no-sync</span></code> after installation to retain them. Install them while online, then run the encoder offline in the directory containing both ZIP files and the linked RN50 checkpoint. The CLIP code must come from OpenAI’s repository.</p>
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>uv<span class="w"> </span>sync<span class="w"> </span>--locked
+uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="nv">numpy</span><span class="o">==</span><span class="m">2</span>.2.6<span class="w"> </span><span class="nv">torch</span><span class="o">==</span><span class="m">2</span>.7.1<span class="w"> </span><span class="nv">torchvision</span><span class="o">==</span><span class="m">0</span>.22.1<span class="w"> </span><span class="nv">Pillow</span><span class="o">==</span><span class="m">11</span>.2.1<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="nv">ftfy</span><span class="o">==</span><span class="m">6</span>.3.1<span class="w"> </span><span class="nv">regex</span><span class="o">==</span><span class="m">2024</span>.11.6<span class="w"> </span><span class="nv">tqdm</span><span class="o">==</span><span class="m">4</span>.67.1<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="s1">'git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6'</span>
+uv<span class="w"> </span>run<span class="w"> </span>--no-sync<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>citbench.coco<span class="w"> </span>--images<span class="w"> </span>val2017.zip<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--annotations<span class="w"> </span>annotations_trainval2017.zip<span class="w"> </span>--weights<span class="w"> </span>RN50.pt<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--n<span class="w"> </span><span class="m">128</span><span class="w"> </span>--batch-size<span class="w"> </span><span class="m">8</span><span class="w"> </span>--device<span class="w"> </span>cpu<span class="w"> </span>--out<span class="w"> </span>coco.npz
+</pre></div>
+</div>
+<p>This command selects the first 128 numeric image IDs with exactly five captions. It sorts each group by annotation ID and rejects captions exceeding CLIP’s 77-token limit. The resulting cohort follows a new selection rule. The program checks the RN50 weight digest, writes <code class="docutils literal notranslate"><span class="pre">coco.npz</span></code> and records image digests, annotation IDs and encoder details in <code class="docutils literal notranslate"><span class="pre">coco.json</span></code>. Use fresh output paths. The remaining image datasets require separate preprocessing using the table above.</p>
+</section>
+<section id="text-and-generated-candidates">
+<h3>Text and generated candidates<a class="headerlink" href="#text-and-generated-candidates" title="Link to this heading">¶</a></h3>
+<ol class="arabic simple">
+<li><p>Obtain titles and first categories following the <a class="reference external" href="https://info.arxiv.org/help/api/tou.html">arXiv metadata terms</a>, or use the English <code class="docutils literal notranslate"><span class="pre">eng</span></code> records of <a class="reference external" href="https://huggingface.co/datasets/brighter-dataset/BRIGHTER-emotion-categories">BRIGHTER emotion categories</a>. Preserve source IDs. Group identical contexts before splitting. Check that recorded labels agree inside a group.</p></li>
+<li><p>The original 2,000 arXiv records yielded 792 titles in the ten most common categories, breaking count ties lexically. The 2,000 BRIGHTER rows yielded 1,853 groups. New downloads do not identify these exact cohorts. For a new experiment, freeze the split and group order before generating candidates.</p></li>
+<li><p>Issue four requests per evaluation context without supplying the label. Use an abstract based on the title for arXiv or a summary of the source text for BRIGHTER. The original generator was <code class="docutils literal notranslate"><span class="pre">qwen2.5:7b</span></code>. Save request IDs, prompts, generation settings, outputs and failure flags. Join by group and draw index 0–3. Do not replace a missing output with another group’s text. The candidates are generated texts, including the arXiv abstracts.</p></li>
+<li><p>Encode the source and its four candidates separately using <a class="reference external" href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/c9745ed1d9f207416be6d2e6f8de32d1f16199bf">MiniLM</a> (384 coordinates) or <a class="reference external" href="https://huggingface.co/sentence-transformers/all-mpnet-base-v2/tree/e8c3b32edf5434bc2275fc9bab85f82640a19130">MPNet</a> (768). For the fixed-view comparison, round cosine scores to 12 decimals. The original comparison puts registry index 1134 for arXiv or 2004 for BRIGHTER first, then fills to 128 groups in evaluation order without repeating that index. These indices are specific to the frozen registry.</p></li>
+</ol>
+</section>
+<section id="build-a-text-bank-with-a-local-encoder">
+<h3>Build a text bank with a local encoder<a class="headerlink" href="#build-a-text-bank-with-a-local-encoder" title="Link to this heading">¶</a></h3>
+<p>Install the optional text dependencies and download a complete snapshot of the linked MiniLM or MPNet revision, including <code class="docutils literal notranslate"><span class="pre">modules.json</span></code>, tokenizer files, weights and pooling configuration. The example uses a local directory named <code class="docutils literal notranslate"><span class="pre">minilm</span></code>. Use the matching directory and revision for MPNet. The revision is supplied by the caller. The manifest records the actual local file digests.</p>
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>uv<span class="w"> </span>sync<span class="w"> </span>--locked
+uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span><span class="nv">numpy</span><span class="o">==</span><span class="m">2</span>.2.6<span class="w"> </span><span class="nv">torch</span><span class="o">==</span><span class="m">2</span>.7.1<span class="w"> </span><span class="nv">transformers</span><span class="o">==</span><span class="m">4</span>.57.1<span class="w"> </span>sentence-transformers<span class="o">==</span><span class="m">5</span>.1.2
+</pre></div>
+</div>
+<p>Write one UTF-8 JSON object per line in <code class="docutils literal notranslate"><span class="pre">evaluation.jsonl</span></code>, using one split and one row per distinct source. The following example illustrates the format. Supply your own four successful generations for each source. The encoder makes no generation requests.</p>
+<div class="highlight-json notranslate"><div class="highlight"><pre><span></span><span class="p">{</span><span class="nt">"source_id"</span><span class="p">:</span><span class="s2">"t1"</span><span class="p">,</span><span class="nt">"text"</span><span class="p">:</span><span class="s2">"Rainfall in April"</span><span class="p">,</span><span class="nt">"candidates"</span><span class="p">:[{</span><span class="nt">"source_id"</span><span class="p">:</span><span class="s2">"t1"</span><span class="p">,</span><span class="nt">"draw"</span><span class="p">:</span><span class="mi">0</span><span class="p">,</span><span class="nt">"text"</span><span class="p">:</span><span class="s2">"April rain totals are compared."</span><span class="p">},{</span><span class="nt">"source_id"</span><span class="p">:</span><span class="s2">"t1"</span><span class="p">,</span><span class="nt">"draw"</span><span class="p">:</span><span class="mi">1</span><span class="p">,</span><span class="nt">"text"</span><span class="p">:</span><span class="s2">"This study examines spring precipitation."</span><span class="p">},{</span><span class="nt">"source_id"</span><span class="p">:</span><span class="s2">"t1"</span><span class="p">,</span><span class="nt">"draw"</span><span class="p">:</span><span class="mi">2</span><span class="p">,</span><span class="nt">"text"</span><span class="p">:</span><span class="s2">"Daily April rainfall is analyzed."</span><span class="p">},{</span><span class="nt">"source_id"</span><span class="p">:</span><span class="s2">"t1"</span><span class="p">,</span><span class="nt">"draw"</span><span class="p">:</span><span class="mi">3</span><span class="p">,</span><span class="nt">"text"</span><span class="p">:</span><span class="s2">"We describe rainfall during April."</span><span class="p">}]}</span>
+</pre></div>
+</div>
+<div class="highlight-sh notranslate"><div class="highlight"><pre><span></span>uv<span class="w"> </span>run<span class="w"> </span>--no-sync<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>citbench.text<span class="w"> </span>evaluation.jsonl<span class="w"> </span>text.npz<span class="w"> </span>--model<span class="w"> </span>minilm<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--revision<span class="w"> </span>c9745ed1d9f207416be6d2e6f8de32d1f16199bf<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--split<span class="w"> </span>evaluation<span class="w"> </span>--device<span class="w"> </span>cpu<span class="w"> </span>--batch-size<span class="w"> </span><span class="m">32</span>
+</pre></div>
+</div>
+<p>The output is <code class="docutils literal notranslate"><span class="pre">text.npz</span></code> with metadata in <code class="docutils literal notranslate"><span class="pre">text.json</span></code>. Preserve the original request log and check token lengths against the encoder limit before encoding. The same loading code works for both fixed-view banks.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">citbench</span><span class="w"> </span><span class="kn">import</span> <span class="n">CandidateBank</span>
+
+<span class="n">bank</span> <span class="o">=</span> <span class="n">CandidateBank</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s2">"text.npz"</span><span class="p">)</span>  <span class="c1"># or "coco.npz"</span>
+<span class="n">x0</span><span class="p">,</span> <span class="n">y0</span><span class="p">,</span> <span class="n">z0</span> <span class="o">=</span> <span class="n">bank</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span> <span class="n">trial</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+<span class="n">x1</span><span class="p">,</span> <span class="n">y1</span><span class="p">,</span> <span class="n">z1</span> <span class="o">=</span> <span class="n">bank</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">trial</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The two draws share trial randomness. Each bank contains <code class="docutils literal notranslate"><span class="pre">z[n,p]</span></code>, <code class="docutils literal notranslate"><span class="pre">x[n,k,d]</span></code>, <code class="docutils literal notranslate"><span class="pre">scores[n,k]</span></code>, <code class="docutils literal notranslate"><span class="pre">source_ids[n]</span></code> and <code class="docutils literal notranslate"><span class="pre">candidate_sources[n,k]</span></code>. Use these arrays for other modalities, keeping the parent IDs of all k slots in each row. The two-view continuous panels below use a separate file format.</p>
+</section>
+<section id="observational-diagnostics">
+<h3>Observational diagnostics<a class="headerlink" href="#observational-diagnostics" title="Link to this heading">¶</a></h3>
+<p>For the recorded-label text analysis, use draw 0 of each label-blind or label-informed arm separately. Keep identical group splits across arms and encoders. The original evaluation has 145 arXiv and 387 BRIGHTER groups.</p>
+<p>For <a class="reference external" href="https://github.com/switchablenorms/CelebAMask-HQ">CelebAMask-HQ</a>, obtain the official <code class="docutils literal notranslate"><span class="pre">CelebAMask-HQ.zip</span></code> with masks, RGB images and <code class="docutils literal notranslate"><span class="pre">CelebAMask-HQ-attribute-anno.txt</span></code>. Match by HQ photo ID and union component masks within each region. Extract the 512-dimensional average-pooled features with ResNet-18 <code class="docutils literal notranslate"><span class="pre">IMAGENET1K_V1</span></code>. Use nose versus hair for Black_Hair, mouth versus eyes and glasses for Eyeglasses, nose versus ears and earrings for Wearing_Earrings, and nose versus eyebrows for Bushy_Eyebrows. Preserve empty masks and ties. Keep the same splits when swapping X and Z. Photo IDs do not establish distinct people. The original cohorts and splits require the archived assignments.</p>
+</section>
+</section>
+<section id="replay-the-continuous-real-data-panels">
+<h2>Replay the continuous real-data panels<a class="headerlink" href="#replay-the-continuous-real-data-panels" title="Link to this heading">¶</a></h2>
+<p>The exact runs require the original <code class="docutils literal notranslate"><span class="pre">input.npz</span></code> for each panel. They are available only to researchers with access to the prepared archives. <strong>Downloads alone cannot recreate these files byte for byte.</strong> The arXiv panel needs the original requests, encodings and registry. COCO needs the original ordered confirmation set and features. A fresh encoding, split or generated text defines a new experiment. Keep the replay hash checks enabled.</p>
+<p>Each file contains distinct Unicode <code class="docutils literal notranslate"><span class="pre">ids</span></code> of shape (128,), plus float64 unit vectors <code class="docutils literal notranslate"><span class="pre">z0</span></code>, <code class="docutils literal notranslate"><span class="pre">z1</span></code> of shape (128, d) and <code class="docutils literal notranslate"><span class="pre">x</span></code> of shape (128, k, d).</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Panel</p></th>
+<th class="head text-right"><p>d</p></th>
+<th class="head text-right"><p>k</p></th>
+<th class="head"><p>Two views of the same source</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">arxiv</span></code></p></td>
+<td class="text-right"><p>384</p></td>
+<td class="text-right"><p>4</p></td>
+<td><p>Archived MiniLM masked-mean title embedding and the normalized first token of its final hidden layer before the pooler</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">coco</span></code></p></td>
+<td class="text-right"><p>1,024</p></td>
+<td class="text-right"><p>5</p></td>
+<td><p>Archived RN50 image embedding and an RN50 embedding of the horizontally flipped RGB image, flipped before preprocessing</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Run in a fresh directory with the two input files under <code class="docutils literal notranslate"><span class="pre">arxiv/</span></code> and <code class="docutils literal notranslate"><span class="pre">coco/</span></code>. An individual run needs only its own file. The package validates the complete file hash and geometric conditions before simulation.</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">citbench.continuous</span><span class="w"> </span><span class="kn">import</span> <span class="n">run</span>
+
+<span class="k">for</span> <span class="n">panel</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"arxiv"</span><span class="p">,</span> <span class="s2">"coco"</span><span class="p">):</span>
+    <span class="n">run</span><span class="p">(</span><span class="n">panel</span><span class="p">,</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"replay"</span><span class="p">),</span> <span class="n">phase</span><span class="o">=</span><span class="s2">"main"</span><span class="p">,</span> <span class="n">input_path</span><span class="o">=</span><span class="n">Path</span><span class="p">(</span><span class="n">panel</span><span class="p">)</span> <span class="o">/</span> <span class="s2">"input.npz"</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>The matched synthetic panels use the same dimensions and candidate counts. They allow a full simulation without restricted inputs. Their results describe the specified synthetic laws.</p>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="catalog.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">Method catalog</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="example-06_dataset.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">Build a dataset</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2027, Jianting Feng
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Data and models</a><ul>
+<li><a class="reference internal" href="#prepare-your-own-inputs">Prepare your own inputs</a><ul>
+<li><a class="reference internal" href="#images-and-descriptions">Images and descriptions</a></li>
+<li><a class="reference internal" href="#build-a-coco-bank-with-openai-clip">Build a COCO bank with OpenAI CLIP</a></li>
+<li><a class="reference internal" href="#text-and-generated-candidates">Text and generated candidates</a></li>
+<li><a class="reference internal" href="#build-a-text-bank-with-a-local-encoder">Build a text bank with a local encoder</a></li>
+<li><a class="reference internal" href="#observational-diagnostics">Observational diagnostics</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#replay-the-continuous-real-data-panels">Replay the continuous real-data panels</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="_static/documentation_options.js?v=d74eeac8"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    <script src="_static/catalog.js?v=aa388f33"></script>
+    </body>
+</html>

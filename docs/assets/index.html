@@ -1,0 +1,122 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CITBench · Diagnostics</title>
+<style>
+*{box-sizing:border-box}body{max-width:820px;margin:auto;padding:16px;font:14px/1.45 system-ui,sans-serif;color:#202020;background:#fff}
+header,nav,#legend{display:flex;align-items:center;gap:7px;flex-wrap:wrap}header{justify-content:space-between;font-size:12px;color:#555;margin-bottom:13px}
+nav{border-bottom:1px solid #ddd}button{font:inherit;cursor:pointer;background:transparent;color:#505050;border:0;padding:7px 10px}nav button[aria-pressed=true]{color:#111;font-weight:650;box-shadow:inset 0 -2px #191919}
+#legend{margin:10px 0 4px}#legend button{font-size:12px;border:1px solid #ccc;border-radius:20px;padding:4px 10px;color:#111;overflow-wrap:anywhere}
+#legend button[aria-pressed=false]{color:#777;text-decoration:line-through;background:#eee}label{font-size:12px;display:flex;align-items:center;margin-left:auto;gap:5px}input{accent-color:#222}
+svg{display:block;width:100%;font:13px "Latin Modern Roman",Georgia,serif;overflow:visible}svg [tabindex]{cursor:crosshair;outline-offset:2px}
+output{display:block;padding:11px 13px;border-radius:8px;background:#f4f4f4;min-height:61px;font-size:13px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#detail{display:block;color:#555;margin-top:3px}#hint{font-size:11px;color:#555;margin:9px 0 0}
+@media(max-width:480px){body{padding:10px}button{padding:6px}label{margin-left:0}nav{gap:2px}}
+.dark{
+ color-scheme:dark;background:#181818;body{color:#f3f3f3;background:#181818}
+ header,#detail,#hint{color:#c7c7c7}nav{border-color:#474747}
+ button,#legend button{color:#ddd;border-color:#666}nav button[aria-pressed=true]{color:white;box-shadow:inset 0 -2px #fff}
+ #legend button[aria-pressed=false]{background:#252525;color:#aaa}input{accent-color:#eee}
+ svg{filter:invert(1)}output{background:#292929}
+}
+</style>
+<header><strong id="design"></strong><span id="sample"></span></header>
+<nav aria-label="Metric"><button>Calibration</button><button>Power</button><button>Null histogram</button></nav>
+<div id="legend"></div><svg role="group" aria-label="Interactive estimates"></svg>
+<output aria-live="polite"><strong id="estimate"></strong><span id="detail"></span></output>
+<p id="hint"></p>
+<script>
+const scheme = matchMedia('(prefers-color-scheme: dark)')
+let override
+function applyTheme() {
+  document.documentElement.classList.toggle('dark', override ?? scheme.matches)
+}
+scheme.addEventListener('change', applyTheme)
+window.addEventListener('message', event => {
+  if (event.source !== parent || typeof event.data?.citbenchDark !== 'boolean') return
+  override = event.data.citbenchDark
+  applyTheme()
+})
+applyTheme()
+const data={"names": ["rank_sign", "rank_size"], "design": "sim384 / direction", "n": 128, "trials": 1000, "alpha": 0.05, "histogram": [["rank_sign", 0.1, 0.11, "", ""], ["rank_sign", 0.2, 0.092, "", ""], ["rank_sign", 0.3, 0.107, "", ""], ["rank_sign", 0.4, 0.102, "", ""], ["rank_sign", 0.5, 0.1, "", ""], ["rank_sign", 0.6, 0.084, "", ""], ["rank_sign", 0.7, 0.08, "", ""], ["rank_sign", 0.8, 0.094, "", ""], ["rank_sign", 0.9, 0.099, "", ""], ["rank_sign", 1.0, 0.132, "", ""], ["rank_size", 0.1, 0.081, "", ""], ["rank_size", 0.2, 0.102, "", ""], ["rank_size", 0.3, 0.109, "", ""], ["rank_size", 0.4, 0.094, "", ""], ["rank_size", 0.5, 0.086, "", ""], ["rank_size", 0.6, 0.106, "", ""], ["rank_size", 0.7, 0.101, "", ""], ["rank_size", 0.8, 0.099, "", ""], ["rank_size", 0.9, 0.093, "", ""], ["rank_size", 1.0, 0.129, "", ""]], "calibration": [["rank_sign", 0.01, 0.01, 0.004805510691058102, 0.018313243055112373], ["rank_sign", 0.025, 0.033, 0.022822383349459574, 0.04603398181728859], ["rank_sign", 0.05, 0.058, 0.044332860252435734, 0.0743364953823516], ["rank_sign", 0.075, 0.085, 0.06845727877099016, 0.10403198577837725], ["rank_sign", 0.1, 0.11, 0.09127777445947532, 0.13105246363748774], ["rank_sign", 0.15, 0.17, 0.14721702235220457, 0.19474414507123863], ["rank_sign", 0.2, 0.202, 0.17752233617220606, 0.2282455781398865], ["rank_size", 0.01, 0.009, 0.004123395660314189, 0.017015783070048987], ["rank_size", 0.025, 0.022, 0.013837414171819514, 0.03311966451498769], ["rank_size", 0.05, 0.041, 0.029580168534036094, 0.0552124593151697], ["rank_size", 0.075, 0.063, 0.048746927556580555, 0.0798880418733556], ["rank_size", 0.1, 0.081, 0.06484353970849123, 0.09967169896848771], ["rank_size", 0.15, 0.134, 0.11348831145459302, 0.1566928154672997], ["rank_size", 0.2, 0.183, 0.1594958343308956, 0.20838662454413182]], "power": [["rank_sign", 0.25, 0.348, 0.318461214147858, 0.37843694448153375], ["rank_sign", 0.5, 0.889, 0.8678739382409133, 0.907802092795809], ["rank_sign", 1.0, 1.0, 0.9963179161033608, 1.0], ["rank_size", 0.25, 0.047, 0.034735062266795375, 0.06201263069307137], ["rank_size", 0.5, 0.047, 0.034735062266795375, 0.06201263069307137], ["rank_size", 1.0, 0.04, 0.028727625285890804, 0.05407269681936851]]}
+const $=s=>document.querySelector(s), svg=$('svg'), ns='http://www.w3.org/2000/svg'
+const tabs=[...document.querySelectorAll('nav button')], symbols=['○','■','△','◆']
+const active=new Set(data.names)
+let metric=1, show=true
+const pct=x=>(100*x).toFixed(1)+'%'
+$('#design').textContent=data.design
+$('#sample').textContent='n = '+data.n+'  ·  '+data.trials.toLocaleString('en-US')+' datasets per cell'
+tabs.forEach((b,i)=>b.onclick=()=>{metric=i;render()})
+const keys=data.names.map((name,j)=>{
+ const b=document.createElement('button')
+ b.textContent=symbols[j]+'  '+name
+ b.onclick=()=>{if(active.has(name)){if(active.size>1)active.delete(name)}else active.add(name);render()}
+ $('#legend').append(b);return b
+})
+const label=document.createElement('label'),check=document.createElement('input')
+check.type='checkbox';check.checked=true;check.onchange=()=>{show=check.checked;render()}
+label.append(check,'95% intervals');$('#legend').append(label)
+function element(tag,attrs,text){
+ const el=document.createElementNS(ns,tag)
+ for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v)
+ if(text!==undefined)el.textContent=text
+ svg.append(el);return el
+}
+function render(){
+ svg.replaceChildren()
+ tabs.forEach((b,i)=>b.setAttribute('aria-pressed',i===metric))
+ keys.forEach((b,j)=>b.setAttribute('aria-pressed',active.has(data.names[j])))
+ label.style.display=metric===2?'none':'flex'
+ const kind=['calibration','power','histogram'][metric], rows=data[kind]
+ const W=Math.max(270,svg.clientWidth), H=W<470?245:268, left=47, right=W-18, top=18, bottom=H-46
+ svg.setAttribute('viewBox','0 0 '+W+' '+H)
+ const maxX=Math.max(...rows.map(r=>r[1])), minX=metric===1?Math.min(...rows.map(r=>r[1])):0
+ const maxY=metric===1?1:Math.min(1,Math.ceil(Math.max(metric===2?.1:maxX,...rows.map(r=>r[4]||r[2]))*20)/20)
+ const x=t=>minX===maxX?(left+right)/2:left+(right-left)*(t-minX)/(maxX-minX)
+ const y=t=>bottom-(bottom-top)*t/maxY
+ const line=(a,b,c,d,attrs={})=>element('line',{x1:a,y1:b,x2:c,y2:d,stroke:'#222',...attrs})
+ const text=(a,b,t,anchor='middle')=>element('text',{x:a,y:b,'text-anchor':anchor,fill:'#333'},t)
+ for(let k=0;k<=4;k++){
+   const f=maxY*k/4
+   line(left,y(f),right,y(f),{stroke:k?'#e1e1e1':'#aaa'})
+   text(left-7,y(f)+4,Number((100*f).toFixed(2))+'%','end')
+ }
+ const ticks=metric===1?[...new Set(rows.map(r=>r[1]))]:Array.from({length:5},(_,i)=>i*maxX/4)
+ ticks.forEach(t=>text(x(t),bottom+18,Number(t.toFixed(3))))
+ text((left+right)/2,H-3,['Nominal level','Alternative strength','Null p-value'][metric])
+ if(metric===0)line(left,bottom,right,y(maxX),{'stroke-dasharray':'2 3'})
+ else line(left,y(metric===1?data.alpha:.1),right,y(metric===1?data.alpha:.1),{'stroke-dasharray':'2 3'})
+ const hits=[]
+ let initial
+ data.names.forEach((name,j)=>{
+   if(!active.has(name))return
+   const points=rows.filter(r=>r[0]===name)
+   if(metric!==2)element('polyline',{points:points.map(r=>x(r[1])+','+y(r[2])).join(' '),stroke:'#202020',fill:'none','stroke-width':1.7,'stroke-dasharray':['none','7 4','3 4','10 3 2 3'][j]})
+   points.forEach(([,t,v,lo,hi])=>{
+     let a=x(t),b=y(v),width=14
+     if(metric===2){
+       width=(right-left)*.088/active.size
+       a=x(t-.05)+([...data.names.filter(n=>active.has(n))].indexOf(name)-(active.size-1)/2)*width
+       element('rect',{x:a-width/2,y:b,width,height:bottom-b,fill:['#fff','#222','#bbb','#666'][j],stroke:'#222'})
+       if(j>1)text(a,b-4,symbols[j])
+     }else{
+       if(show){
+         line(a,y(lo),a,y(hi));for(const h of [lo,hi])line(a-3,y(h),a+3,y(h))
+       }
+       const attr={fill:j%2?'#181818':'white',stroke:'#111','stroke-width':1.5}
+       if(j===0)element('circle',{cx:a,cy:b,r:4,...attr})
+       else element('path',{d:['','M-4,-4h8v8h-8z','M0,-5L5,4H-5Z','M0,-5L5,0L0,5L-5,0Z'][j],transform:'translate('+a+' '+b+')',...attr})
+     }
+     const title=name+'  ·  '+['Type I error','Power','Bin fraction'][metric]+' '+pct(v)+'  ('+Math.round(v*data.trials)+'/'+data.trials+')'
+     const details=metric===2?('p '+(t===.1?'[':'(')+(t-.1).toFixed(1)+', '+t.toFixed(1)+']'):(metric===1?'η = '+t+'   ·   α = '+data.alpha:'α = '+t)+(show?'   ·   95% CI '+pct(lo)+' – '+pct(hi):'')
+     const reveal=()=>{$('#estimate').textContent=title;$('#detail').textContent=details}
+     if(!initial || (j===data.names.findIndex(n=>active.has(n)) && t===[data.alpha,.5,.1][metric])) initial=reveal
+     hits.push(()=>{const el=element('rect',{x:a-width/2,y:b-7,width,height:metric===2?bottom-b+7:14,fill:'transparent',tabindex:0,role:'img','aria-label':title+' '+details})
+       el.onfocus=el.onclick=el.onpointerenter=reveal})
+   })
+ })
+ hits.forEach(fn=>fn());initial()
+ $('#hint').textContent=['Dotted diagonal: nominal rejection.','Dotted line: nominal level '+pct(data.alpha)+'.','Dotted line: uniform bin mass.'][metric]+' '+(metric!==2&&show?'Pointwise exact binomial intervals. ':'')+'Hover, tap or tab to inspect.'
+}
+let lastWidth=svg.clientWidth
+new ResizeObserver(() => { if(svg.clientWidth!==lastWidth){lastWidth=svg.clientWidth;render()} }).observe(document.body)
+render()
+</script></html>

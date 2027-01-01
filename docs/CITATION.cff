@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the CITBench software version you used and the original papers for the tests you evaluated."
+type: software
+title: "CITBench: Known-truth benchmarks for conditional independence tests"
+authors:
+  - family-names: Feng
+    given-names: Jianting
+version: "0.1.0"
+license: MIT
