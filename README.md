@@ -7,14 +7,14 @@
   <a href="#install-from-pypi"><img src="manual/static/badges/pypi.svg" alt="PyPI: pending"></a>
   <a href="pyproject.toml"><img src="manual/static/badges/python.svg" alt="Python 3.12+"></a>
   <a href="LICENSE"><img src="manual/static/badges/license.svg" alt="License: MIT"></a>
-  <a href="docs/catalog.html"><img src="manual/static/badges/archive.svg" alt="Archive: 55 configurations"></a>
+  <a href="https://jiantingfeng.github.io/CITBench/catalog.html"><img src="manual/static/badges/archive.svg" alt="Archive: 55 configurations"></a>
 </p>
 <p align="center">
   <a href="#quick-start">Quick start</a> ·
   <a href="notebooks/first_test.ipynb">First tutorial</a> ·
-  <a href="docs/index.html">Documentation</a> ·
-  <a href="docs/api.html">Python API</a> ·
-  <a href="CITATION.cff">Cite CITBench</a>
+  <a href="https://jiantingfeng.github.io/CITBench/">Documentation</a> ·
+  <a href="https://jiantingfeng.github.io/CITBench/api.html">Python API</a> ·
+  <a href="https://jiantingfeng.github.io/CITBench/citation.html">Cite CITBench</a>
 </p>
 
 How often does your test raise a false alarm? Which kinds of dependence can it detect? CITBench generates datasets where you know whether X and Y are independent given Z.
@@ -44,7 +44,7 @@ pip install citbench
 uv add citbench
 ```
 
-Planned links · [PyPI project](https://pypi.org/project/citbench/) · [Download wheel or source](https://pypi.org/project/citbench/#files) · [Online documentation](https://jiantingfeng.github.io/CITBench/)
+Planned links · [PyPI project](https://pypi.org/project/citbench/) · [Download wheel or source](https://pypi.org/project/citbench/#files)
 
 ## Try your own test
 
