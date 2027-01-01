@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     env:
       OPENBLAS_NUM_THREADS: "1"
@@ -80,7 +80,7 @@ jobs:
   pages:
     needs: build
     if: github.event_name == 'release' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     concurrency:
       group: github-pages
       cancel-in-progress: false
@@ -97,7 +97,7 @@ jobs:
   pypi:
     if: github.event_name == 'release' && !github.event.release.prerelease
     needs: [build, pages]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     environment:
       name: pypi
       url: https://pypi.org/project/citbench/
